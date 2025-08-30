@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2" bordercolor="orange" width="500" height="500" cellspacing="0">
+        <tr bgcolor="gray" align="center">
+            <th>name</th>
+            <th>POSITION</th>
+            <th>WAGE</th>
+        </tr>
+    
+    <tr align="center">
+        <td>Emman Johnson</td>
+        <td>Sales Associate</td>
+        <td><font color="orange"><b>$15.50 per hour</b></font></td>
+    </tr>
+    <tr  bgcolor="gray" align="center">
+        <td>Liam Thompson</td>
+        <td>Customer Service Representive</td>
+        <td><font color="orange"><b>$14.75 per hour</b></font></td>
+    </tr>
+    <tr align="center">
+        <td>Olivia Rodriguez</td>
+        <td>CMarketing Coordinator </td>
+        <td><font color="orange"><b>$18.25 per hour</b></font></td>
+    </tr>
+    <tr bgcolor="gray" align="center">
+        <td>Noah Smith</td>
+        <td>IT Support Specialist</td>
+        <td><font color="orange"><b>$20.00 per hour</b></font></td>
+    </tr>
+    <tr align="center">
+        <td>Ava Davis</td>
+        <td>Administrative Assistant</td>
+        <td><font color="orange"><b>$16.80 per hour</b></font></td>
+    </tr>
+    </table>
+
+    <br><hr>
+
+    <table border="1" cellspacing="0" width="300" height="300">
+        <tr>
+            <th>Call ME</th>
+            <td align="center"><a href='tel:00201066389106'>Call ME</a></td>
+        </tr>
+        <tr>
+            <th>WhatsApp</th>
+            <td align="center"><a href='http:/wa.me/00201066389106'>WhatsApp</a></td>
+        </tr>
+        <tr>
+            <th>Send Message</th>
+            <td align="center"><a href='sms:00201066389106'>Send Message</a></td>
+        </tr>
+        <tr>
+            <th>Send an Email</th>
+            <td align="center"><a href='mailto:ahmed@gmail.com?cc=mohamed@gmail.com&bcc=mahmoud@gmail.com&subject=Hello&body=call me'>Send an Email</a></td>
+        </tr>
+    </table>
+    
+    <br><hr>
+    <table border="3" width="600" height="600" bgcolor="aqua" cellspacing="5">
+        <tr>
+            <th rowspan="3">Day</th>
+            <td colspan="3" align="center">seminar</td>
+        </tr>
+        <tr>
+            <!-- <th>Day</th> -->
+            <td colspan="2" align="center">schedule</td>
+            <td rowspan="2" align="center">topic</td>
+        </tr>
+        <tr>
+            <!-- <th>Day</th> -->
+            <td align="center">begin</td>
+            <td align="center">end</td>
+            <!-- <td>topic</td> -->
+        </tr>
+        <tr>
+            <td rowspan="2">Monday</td>
+            <td rowspan="2" bgcolor="orange">8:00 am</td>
+            <td rowspan="2" bgcolor="blue">5.00 pm</td>
+            <td>introduction to xml</td>
+        </tr>
+        <tr>
+            <!-- <td>Monday</td> -->
+            <!-- <td>8:00 am</td> -->
+            <!-- <td>5.00 pm</td> -->
+            <td>Validity:DTD and Relax NG</td>
+        </tr>
+        <tr>
+            <td rowspan="3">Tuesday</td>
+            <td bgcolor="orange">8:00 am</td>
+            <td bgcolor="orange">11.00 am</td>
+            <td>XPath</td>
+        </tr>
+        <tr>
+            <!-- <td>Tuesday</td> -->
+            <td bgcolor="orange">11:00 am</td>
+            <td bgcolor="green">2.00 pm</td>
+            <td rowspan="2">XSL Transformatics</td>
+        </tr>
+        <tr>
+            <!-- <td>Tuesday</td> -->
+            <td bgcolor="green">2:00 pm</td>
+            <td bgcolor="blue">5.00 pm</td>
+            <!-- <td>XSL Transformatics</td> -->
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td bgcolor="orange">8:00 pm</td>
+            <td bgcolor="green">12.00 pm</td>
+            <td>XSL Formating Objects</td>
+        </tr>
+    </table>
+
+    <br><hr>
+
+        <form action="home.html" method="get">
+            <table>
+                <tr align="left">
+                    <th><label for="1">Text:</label></th>
+                    <td><input type="text" id="1" name="text"></td>
+                </tr>
+                <tr align="left">
+                    <th><label for="2"  >Password:</label></th>
+                    <td><input type="password" id="2" name="password"></td>
+                </tr>
+                <tr align="left">
+                    <th><label for="3" >Date:</label></th>
+                    <td><input type="date" id="3" name="date"></td>
+                </tr>
+                <tr align="left">
+                    <th><label for="4" >Number:</label></th>
+                    <td><input type="number" id="4" min="10" max="20" name="number"></td>
+                </tr>
+                <tr align="left">
+                    <th><label for="5" >Email:</label></th>
+                    <td><input type="email" id="5"name="email"></td>
+                </tr>
+                <tr align="left">
+                    <th><label for="6" >Upload File:</label></th>
+                    <td><input type="file" id="6" name="file"></td>
+                </tr>
+                <tr align="left">
+                    <th><label for="7">Gender:</label></th>
+                    <td>
+                        <input type="radio" id="7" name="gender" value="male">MALE
+                        <input type="radio" id="7" name="gender" value="female">FEMALE
+                    </td>
+                </tr>
+                <tr align="left">
+                    <th><label for="8">Interest:</label></th>
+                    <td>
+                        <input type="checkbox" id="8" name="Interest">Coding
+                        <input type="checkbox" id="8" name="Interest">Music
+                        <input type="checkbox" id="8" name="Interest">Sports
+                    </td>
+                </tr>
+                <tr align="left">
+                    <th><label for="9">Message:</label></th>
+                    <td> <textarea id="9" name="Message"></textarea> </td>
+                </tr>
+                <tr align="left">
+                    <th><label for="10">Country:</label></th>
+                    <td> 
+                        <select id="10">
+                            <option value="Select" name="select">Select</option>
+                            <option value="Select" name="select">Select</option>
+                            <option value="Select" name="select">Select</option>
+                            <option value="Select" name="select">Select</option>
+                        </select> 
+                    </td>
+                </tr>
+                <tr align="center">
+                    <td colspan="2"><input type="submit"></td>
+                </tr>
+            </table>
+        </form>
+        
+
+</body>
+</html>
